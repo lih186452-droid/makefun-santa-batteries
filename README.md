@@ -1,8 +1,10 @@
+[![make.fun](https://make.fun/badge/u-shino-the-gift-santa-never-gives-e35081c9.svg)](https://make.fun/bounty/u-shino-the-gift-santa-never-gives-e35081c9)
+[![rank](https://make.fun/badge/u-shino-the-gift-santa-never-gives-e35081c9/lih186452-droid/makefun-santa-batteries/rank.svg)](https://make.fun/bounty/u-shino-the-gift-santa-never-gives-e35081c9/leaderboard)
+[![reward](https://make.fun/badge/u-shino-the-gift-santa-never-gives-e35081c9/lih186452-droid/makefun-santa-batteries/reward.svg)](https://make.fun/bounty/u-shino-the-gift-santa-never-gives-e35081c9)
+
 # Santa Never Gives Batteries
 
 Santa never gives batteries because parents deserve one morning of false hope.
-
-[![rank](https://make.fun/badge/u-shino-the-gift-santa-never-gives-e35081c9/liabcz2006-cmyk/makefun-santa/rank.svg)](https://make.fun/bounty/u-shino-the-gift-santa-never-gives-e35081c9)
 
 ## Run
 
