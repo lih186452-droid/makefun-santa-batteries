@@ -5,7 +5,12 @@ ENTRY = "Santa never gives batteries because parents deserve one morning of fals
 
 
 def write_entry() -> Path:
-    """Write the entry to /output, falling back to a local output directory."""
+    """Write the exact entry line to the first writable output location.
+
+    The preferred destination is ``/output/entry.txt``. If creating or writing
+    there fails, try ``output/entry.txt`` relative to the current directory.
+    If both destinations fail, propagate the final filesystem error.
+    """
     destinations = (Path("/output/entry.txt"), Path("output/entry.txt"))
     last_error = None
 
