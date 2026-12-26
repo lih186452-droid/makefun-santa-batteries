@@ -1,7 +1,7 @@
 from pathlib import Path
 
 
-ENTRY = "Santa never ever gives fondue sets because cheese stains outlive the marriage."
+ENTRY = "Santa never gives violins because practice sounds like cats negotiating a hostage."
 
 
 def write_entry() -> Path:

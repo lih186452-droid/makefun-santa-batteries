@@ -6,7 +6,7 @@ from unittest.mock import patch
 import main
 
 
-EXPECTED = "Santa never ever gives fondue sets because cheese stains outlive the marriage."
+EXPECTED = "Santa never gives violins because practice sounds like cats negotiating a hostage."
 
 
 class EntryTest(unittest.TestCase):
